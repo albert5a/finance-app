@@ -1,1 +1,1 @@
-const fullName = ''
+const lastName = ''

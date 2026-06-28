@@ -11,6 +11,9 @@
         "lint": "eslint .",
         "postinstall": "npx husky install"
     },
+    "lint-staged": {
+        "*.{ts,js}": "eslint --fix"
+    },
     "keywords": [],
     "author": "",
     "license": "ISC",
