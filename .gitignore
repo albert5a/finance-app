@@ -1,1 +1,5 @@
 node_modules
+.postgres
+docker-compose.yml
+.env
+dist
